@@ -1,0 +1,8 @@
+/.wrangler
+/wrangler.toml
+node_modules/
+.env
+.env.*
+*.log
+
+.vscode/settings.json
